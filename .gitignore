@@ -1,0 +1,15 @@
+# 忽略所有大文件
+*.mp4
+*.onnx
+*.db3
+*.mcap
+hw_lidar/
+
+# 忽略编译文件夹
+build/
+install/
+log/
+
+# 忽略 IDE 缓存
+.vscode/
+.git/
